@@ -1,0 +1,13 @@
+[package]
+name = "semcmp-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["aleramitrov"]
+license = "MIT"
+description = "Semantic version comparison CLI"
+
+[dependencies]
+
+[lib]
+name = "semcmp"
+path = "src/lib.rs"
